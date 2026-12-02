@@ -1,47 +1,70 @@
-📦 Almacén Perú – Sistema de Gestión de Inventarios
 
-📋 Descripción
+# 📦 ALMACÉN PERÚ
 
-Almacén Perú es un proyecto de aplicación web orientado a la gestión y organización de almacenes, facilitando el control de productos y el manejo de inventarios.
+### Sistema de Gestión de Inventarios
 
-Este proyecto tiene una finalidad académica y busca aplicar los conocimientos adquiridos durante el cuarto ciclo de estudios.
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Web](https://img.shields.io/badge/Aplicación_Web-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)
 
-🎯 Objetivos del proyecto
+---
 
-📦 Facilitar la gestión de productos.
+# 📋 DESCRIPCIÓN
 
-📊 Mejorar el control de inventarios.
+**Almacén Perú** es una aplicación web orientada a la gestión y organización de almacenes, facilitando el control de productos y el manejo de inventarios.
 
-🗃️ Organizar la información del almacén.
+Proyecto académico desarrollado para aplicar los conocimientos adquiridos durante el cuarto ciclo de Ingeniería de Sistemas.
 
-💻 Aplicar conocimientos de desarrollo web.
+---
 
-📈 Facilitar la toma de decisiones mediante la información.
+# 🌐 ACCESO A LA APLICACIÓN
 
-🛠️ Herramientas y plataformas
+[![Acceder a Almacén Perú](https://img.shields.io/badge/ACCEDER_A_LA_APLICACIÓN-2EA44F?style=for-the-badge&logo=vercel&logoColor=white)](https://almacenperu.vercel.app/)
 
-GitHub: almacenamiento y control de versiones del proyecto.
+🔗 **Link directo:** https://almacenperu.vercel.app/
 
-Vercel: publicación de la aplicación web.
+---
 
-Navegador web: acceso a la aplicación.
+# 🎯 OBJETIVOS
 
-📚 Conocimientos aplicados
+- 📦 Facilitar la gestión de productos.
+- 📊 Mejorar el control de inventarios.
+- 🗃️ Organizar la información del almacén.
+- 💻 Aplicar conocimientos de desarrollo web.
+- 📈 Facilitar la toma de decisiones mediante la información.
 
-Lógica de programación.
+---
 
-Gestión de información.
+# 🛠️ HERRAMIENTAS Y PLATAFORMAS
 
-Fundamentos de bases de datos.
+| HERRAMIENTA | DESCRIPCIÓN |
+|---|---|
+| 🐙 **GitHub** | Almacenamiento y control de versiones. |
+| ▲ **Vercel** | Despliegue y publicación web. |
+| 🌐 **Navegador web** | Acceso a la aplicación. |
 
-Desarrollo de aplicaciones web.
+---
 
-Diseño de interfaces.
+# 📚 CONOCIMIENTOS APLICADOS
 
-Control de versiones.
+- Lógica de programación.
+- Gestión de información.
+- Fundamentos de bases de datos.
+- Desarrollo de aplicaciones web.
+- Diseño de interfaces.
+- Control de versiones.
 
-Área: Desarrollo web y gestión de información.
+---
 
-https://almacenperu.vercel.app/  LINK DIRECTO
+# 🎓 INFORMACIÓN ACADÉMICA
+
+| CAMPO | DESCRIPCIÓN |
+|---|---|
+| **Carrera** | Ingeniería de Sistemas |
+| **Ciclo** | Cuarto ciclo |
+| **Área** | Desarrollo web y gestión de información |
+| **Tipo de proyecto** | Académico |
+
+---
 
 ⭐ Proyecto desarrollado con fines educativos y de aprendizaje tecnológico.
