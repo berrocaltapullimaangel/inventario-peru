@@ -42,6 +42,6 @@ Control de versiones.
 
 Área: Desarrollo web y gestión de información.
 
-País: Perú 🇵🇪
+https://almacenperu.vercel.app/----LINK DIRECTO
 
 ⭐ Proyecto desarrollado con fines educativos y de aprendizaje tecnológico.
